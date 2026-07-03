@@ -19,7 +19,7 @@
 		"@sveltejs/kit": "^2.65.2",
 		"@sveltejs/vite-plugin-svelte": "^7.1.2",
 		"@types/node": "^25.9.3",
-		"prettier": "^3.8.4",
+		"prettier": "^3.9.4",
 		"prettier-plugin-svelte": "^4.1.1",
 		"shared": "*",
 		"svelte": "^5.56.3",
